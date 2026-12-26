@@ -22,6 +22,7 @@
 
 ### Selected projects
 
+- [Import Trails](https://github.com/riyanshlunia/import-trails) — Find which Python tests a code change might affect and follow each import back to its line number. [Try the interactive report](https://riyanshlunia.github.io/import-trails/).
 - [Customer churn prediction](https://github.com/riyanshlunia/customer-churn-mlops) — Train and compare churn models, serve predictions through a REST API, and monitor data drift.
 - [Business lead discovery](https://github.com/riyanshlunia/business-lead-discovery) — A Next.js and FastAPI starter project for finding, scoring, and exporting business leads.
 - [Kanban task manager](https://github.com/riyanshlunia/Kanban-Task-Manager) — A web app for organizing tasks on a Kanban board.
